@@ -1,0 +1,84 @@
+body {
+ font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-image: url('./ASSETS/cib.jpg');
+    background-size: cover;       /* cobre toda a tela */
+    background-position: center;  /* centraliza a imagem */
+    background-repeat: no-repeat; /* evita repetição */
+}
+
+header {
+background-color: #05077b;
+color: rgb(12, 185, 232);
+padding: 20px;
+text-align: center;
+}
+
+form {
+background-color: darkslateblue;
+padding: 25px;
+border-radius: 12px;
+max-width: 450px;
+margin: 30px auto;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+color: white;
+}
+
+label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+
+}
+.labelzin{
+    color: aqua;
+}
+select {
+width: 100%;
+padding: 8px;
+border: none;
+border-radius: 8px;
+margin-top: 5px;
+
+}
+
+.turn {
+background-color: #4a3fa5;
+padding: 15px;
+border-radius: 10px;
+margin-top: 20px;
+text-align: left; /* opções alinhadas à esquerda */
+}
+
+
+
+legend {
+font-weight: bold;
+margin-bottom: 8px;
+color: aqua;
+
+}
+
+button {
+background-color: #05077b;
+color: rgb(12, 185, 232);
+border: none;
+padding: 10px;
+width: 100%;
+border-radius: 8px;
+font-weight: bold;
+margin-top: 20px;
+}
+
+button {
+background-color: #0a0ca5;
+cursor: pointer;
+}
+
+footer {
+background-color: #05077b;
+color: aqua;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Formulário de Inscrição para Workshop de Desenvolvimento Web</h1>
+        <p> Participe do nosso workshop intensivo sobre Desenvolvimento Web Moderno! Aprenda as tecnologias mais
+            recentes do mercado, como HTML5, CSS3, JavaScript e frameworks populares, através de atividades práticas e
+            projetos guiados. Este workshop é ideal para iniciantes que desejam entrar na área ou profissionais que
+            buscam se atualizar </p>
+    </header>
+
+    <nav>
+        <form action="#" method="post">
+            <div class="textinho">
+                <label class="labelzin">
+                
+                <div>
+                    <label for="nome">Nome: </label>
+                    <input type="text" id="nome" name="nome_br" placeholder="Ex: Mario Sergio Cortela">
+                    
+                </div>
+                <div>
+                    
+                    <label for="cidade">Cidade: </label>
+                    <input type="text" id="cidade" name="cidade" placeholder="Ex: Sumaré">
+                </div>
+                <div>
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email_br" placeholder="Ex: mario.s.cortela@gmail.com">
+                </div>
+                <div>
+                    <label for="telefone">Telefone: </label>
+                    <input type="tel" id="telefone" name="telefone_br" placeholder="Ex: (99) 99999-9999 ">
+                </div>
+                </label>
+                <div>
+                    <legend><b>Área de Interesse: </b></legend>
+                    <select>
+                        <option value="back">Desenvolvimento BackEnd</option>
+                        <option value="front">Desenvolvimento FrontEnd</option>
+                        <option value="sql">Linguagem SQL</option>
+                        <option value="full">Fullstack</option>
+
+                    </select>
+
+                </div>
+                <div>
+                    <legend><b>Faixa Etária: </b></legend>
+                    <select>
+                        <option value="16-18">16-18</option>
+                        <option value="19-23">19-23</option>
+                        <option value="24-29">24-29</option>
+                        <option value="30+">30+</option>
+
+                    </select>
+
+                </div>
+            </div>
+            <div class="turn">
+                <legend><b>Turnos:</b></legend>
+
+                <label for="manha">Manhã</label><br>
+                <input type="radio" id="manha" name="turno" value="manha">
+
+                <label for="tarde">Tarde</label><br>
+                <input type="radio" id="tarde" name="turno" value="tarde">
+
+                <label for="noite">Noite</label><br>
+                <input type="radio" id="noite" name="turno" value="noite">
+
+                <label for="integral">Integral</label><br>
+                <input type="radio" id="integral" name="turno" value="integral">
+
+
+                <legend><b>Tópicos de Interesse: </b></legend>
+
+                <label for="cod">HTML, CSS e JavaScript</label><br>
+                <input type="checkbox" id="cod" name="topic" value="cod">
+
+                <label for="db">MySQL</label><br>
+                <input type="checkbox" id="db" name="topic" value="db">
+
+                <label for="api">APIs</label><br>
+                <input type="checkbox" id="api" name="topic" value="api">
+
+                <label for="git">Controle de Versão com GIT</label><br>
+                <input type="checkbox" id="git" name="topic" value="git">
+
+
+            </div>
+            <button type="submit">Enviar</button>
+
+        </form>
+    </nav>
+
+    <footer>
+        <p>&copy; Demori's Tech</p>
+    </footer>
+
+</body>
+
+</html>
