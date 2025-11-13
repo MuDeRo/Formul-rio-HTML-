@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -11,36 +11,46 @@
 <body>
     <header>
         <h1>Formulário de Inscrição para Workshop de Desenvolvimento Web</h1>
-        <p> Participe do nosso workshop intensivo sobre Desenvolvimento Web Moderno! Aprenda as tecnologias mais
+        <p>
+            Participe do nosso workshop intensivo sobre Desenvolvimento Web Moderno! Aprenda as tecnologias mais
             recentes do mercado, como HTML5, CSS3, JavaScript e frameworks populares, através de atividades práticas e
             projetos guiados. Este workshop é ideal para iniciantes que desejam entrar na área ou profissionais que
-            buscam se atualizar </p>
+            buscam se atualizar.
+        </p>
     </header>
 
     <nav>
-        <form action="#" method="post">
+        <form action="#" method="post" enctype="multipart/form-data">
             <div class="textinho">
                 <label class="labelzin">
-                
-                <div>
-                    <label for="nome">Nome: </label>
-                    <input type="text" id="nome" name="nome_br" placeholder="Ex: Mario Sergio Cortela">
-                    
-                </div>
-                <div>
-                    
-                    <label for="cidade">Cidade: </label>
-                    <input type="text" id="cidade" name="cidade" placeholder="Ex: Sumaré">
-                </div>
-                <div>
-                    <label for="email">Email: </label>
-                    <input type="email" id="email" name="email_br" placeholder="Ex: mario.s.cortela@gmail.com">
-                </div>
-                <div>
-                    <label for="telefone">Telefone: </label>
-                    <input type="tel" id="telefone" name="telefone_br" placeholder="Ex: (99) 99999-9999 ">
-                </div>
+
+                    <div>
+                        <label for="nome">Nome: </label>
+                        <input type="text" id="nome" name="nome_br" placeholder="Ex: Mario Sergio Cortela">
+                    </div>
+
+                    <div>
+                        <label for="cidade">Cidade: </label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Ex: Sumaré">
+                    </div>
+
+                    <div>
+                        <label for="email">Email: </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email_br" 
+                            placeholder="Ex: mario.s.cortela@gmail.com"
+                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                            title="Digite um email válido (ex: usuario@dominio.com)">
+                    </div>
+
+                    <div>
+                        <label for="telefone">Telefone: </label>
+                        <input type="tel" id="telefone" name="telefone_br" placeholder="Ex: (99) 99999-9999 ">
+                    </div>
                 </label>
+
                 <div>
                     <legend><b>Área de Interesse: </b></legend>
                     <select>
@@ -48,10 +58,9 @@
                         <option value="front">Desenvolvimento FrontEnd</option>
                         <option value="sql">Linguagem SQL</option>
                         <option value="full">Fullstack</option>
-
                     </select>
-
                 </div>
+
                 <div>
                     <legend><b>Faixa Etária: </b></legend>
                     <select>
@@ -59,11 +68,18 @@
                         <option value="19-23">19-23</option>
                         <option value="24-29">24-29</option>
                         <option value="30+">30+</option>
-
                     </select>
-
                 </div>
+
+                
+                <div class="upload">
+                    <legend><b>Anexe seu Portfólio ou Projeto Anterior:</b></legend>
+                    <p>Envie um arquivo (PDF, ZIP ou imagem) com um projeto web que você já desenvolveu — opcional, mas ajuda a conhecermos seu nível técnico.</p>
+                    <input type="file" id="arquivo" name="arquivo" accept=".pdf,.zip,.jpg,.jpeg,.png">
+                </div>
+                
             </div>
+
             <div class="turn">
                 <legend><b>Turnos:</b></legend>
 
@@ -79,7 +95,6 @@
                 <label for="integral">Integral</label><br>
                 <input type="radio" id="integral" name="turno" value="integral">
 
-
                 <legend><b>Tópicos de Interesse: </b></legend>
 
                 <label for="cod">HTML, CSS e JavaScript</label><br>
@@ -93,9 +108,8 @@
 
                 <label for="git">Controle de Versão com GIT</label><br>
                 <input type="checkbox" id="git" name="topic" value="git">
-
-
             </div>
+
             <button type="submit">Enviar</button>
 
         </form>

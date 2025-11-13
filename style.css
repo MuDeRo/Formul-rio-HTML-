@@ -50,6 +50,10 @@ margin-top: 20px;
 text-align: left; /* opções alinhadas à esquerda */
 }
 
+.upload{
+    margin-top: 10px;
+
+}
 
 
 legend {
